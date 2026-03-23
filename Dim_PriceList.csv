@@ -1,0 +1,12 @@
+MaterialNumber,Product_Desc,ListPrice,Category
+TUBE-FOS-15,15mL Tube Standard,125.0,Consumables
+TUBE-BIO-15,15mL Tube Bio-Pure,128.8,Consumables
+TUBE-FOS-50,50mL Tube Standard,60.0,Consumables
+TUBE-BIO-50,50mL Tube Bio-Pure,61.8,Consumables
+TIP-FOS-200u,200uL Tips Standard,11.5,Consumables
+TIP-BIO-200u,200uL Tips Bio-Pure,11.8,Consumables
+PLATE-FOS-384,384-Well Plate Standard,40.0,Consumables
+PLATE-BIO-384,384-Well Plate Bio-Pure,41.2,Consumables
+DISH-FOS-100,Petri Dish 100mm,40.0,Consumables
+PIP-SNGL-1000,Pipette 1000uL,350.0,Hardware
+CENT-MINI-01,Mini Centrifuge,1025.0,Hardware
